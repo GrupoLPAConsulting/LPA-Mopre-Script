@@ -1,6 +1,8 @@
 {
- "actualizado": "2026-12-05T20:23:19+00:00",
- "alertas": [],
+ "actualizado": "2026-12-06T20:24:34+00:00",
+ "alertas": [
+  "El método por IPC no pasó el autotest este mes: no se estimó ningún período nuevo. Cargar el tope a mano si hace falta."
+ ],
  "topes": {
   "202604": {
    "estado": "confirmado",
@@ -39,7 +41,7 @@
   },
   "202611": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 304/2026, art. 3 · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS",
+   "fuente": "Resolución ANSES 304/2026, art. 3 · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS",
    "valor": 4861685.38
   },
   "202612": {
