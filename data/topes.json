@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:59:45+00:00",
+ "actualizado": "2026-12-17T17:53:22+00:00",
  "alertas": [],
  "topes": {
   "202604": {
@@ -44,7 +44,7 @@
   },
   "202612": {
    "estado": "confirmado",
-   "fuente": "calculado por movilidad (IPC 2026-10: 2.17%) · importe entero corroborado por IMSS · importe entero corroborado por IMSS",
+   "fuente": "calculado por movilidad (IPC 2026-10: 2.17%) · importe entero corroborado por IMSS · importe entero corroborado por IMSS · importe entero corroborado por IMSS",
    "valor": 4967183.95
   }
  }
