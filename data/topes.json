@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-27T18:00:38+00:00",
+ "actualizado": "2026-12-28T22:21:43+00:00",
  "alertas": [],
  "topes": {
   "202604": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 74/2026",
+   "fuente": "resolución ANSES (ancla verificada)",
    "valor": 4162912.57
   },
   "202605": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 110/2026",
+   "fuente": "resolución ANSES (ancla verificada)",
    "valor": 4303619.01
   },
   "202606": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 139/2026",
+   "fuente": "resolución ANSES (ancla verificada)",
    "valor": 4414652.38
   },
   "202607": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 186/2026",
+   "fuente": "resolución ANSES (ancla verificada)",
    "valor": 4509567.41
   },
   "202608": {
@@ -39,12 +39,12 @@
   },
   "202611": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 304/2026, art. 3",
+   "fuente": "resolución ANSES (ancla verificada)",
    "valor": 4861685.38
   },
   "202612": {
    "estado": "confirmado",
-   "fuente": "Resolución ANSES 327/2026, art. 3",
+   "fuente": "resolución ANSES (ancla verificada) · importe entero corroborado por IMSS",
    "valor": 4967183.95
   }
  }
