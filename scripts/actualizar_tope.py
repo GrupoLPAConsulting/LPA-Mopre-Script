@@ -49,6 +49,7 @@ ANCLAS = {
     "202606": 4414652.38,   # Res. ANSES 139/2026
     "202607": 4509567.41,   # Res. ANSES 186/2026
     "202611": 4861685.38,   # Res. ANSES 304/2026, art. 3
+    "202612": 4967183.95,   # Res. ANSES 327/2026, art. 3
 }
 # Movilidades publicadas en esas resoluciones (para el autotest del IPC):
 # período_tope -> (mes_IPC, % con 2 decimales)
@@ -170,7 +171,9 @@ def main():
     for per, val in ANCLAS.items():
         actual = topes.get(per)
         if actual is None or (actual.get("estado") != "manual" and
-                              abs(float(actual.get("valor", 0)) - val) > 0.005):
+                              (abs(float(actual.get("valor", 0)) - val) > 0.005 or
+                               actual.get("estado") != "confirmado" or
+                               not actual.get("fuente", "").startswith("resolución ANSES"))):
             topes[per] = {"valor": val, "fuente": "resolución ANSES (ancla verificada)",
                           "estado": "confirmado"}
 
@@ -199,7 +202,9 @@ def main():
         elif (abs(float(actual["valor"]) - val_imss) > 0.005 and
               abs(round(float(actual["valor"])) - round(val_imss)) <= 1):
             # IMSS elimina los centavos: conserva la cifra exacta y sólo valida el entero.
-            actual["fuente"] = actual.get("fuente", "") + " · importe entero corroborado por IMSS"
+            marca = "importe entero corroborado por IMSS"
+            if marca not in actual.get("fuente", ""):
+                actual["fuente"] = actual.get("fuente", "") + " · " + marca
     elif per_imss is None:
         alertas.append("La página IMSS cambió de formato: no se encontró período o valor.")
 
